@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2
+
+- Update Playwright to 1.65.1 and the pinned setup-node action to 7.2.0.
+
 ## 1.6.1
 
 - Update music metadata parsing to 12.2.3, which bounds file-type detection allocations and includes audio metadata parsing fixes.
